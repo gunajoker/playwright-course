@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TestStage Academy | Playwright Automation Course Online | Live Classes for Freshers, Manual Testers &amp; Selenium Testers</title>
+  <meta name="description" content="Learn Playwright automation testing with TypeScript in live online classes. Tracks for freshers, manual testers and Selenium testers. Build a real framework, CI/CD and API tests. Free demo class.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="#top" class="logo">Test<span>Stage</span> Academy</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#tracks">Who it's for</a>
+      <a href="#syllabus">Syllabus</a>
+      <a href="#batches">Batches</a>
+      <a href="#compare">Selenium vs Playwright</a>
+      <a href="#projects">Projects</a>
+      <a href="#trainer">Trainer</a>
+      <a href="#faq">FAQ</a>
+      <a href="#enquire" class="btn btn-small">Free demo class</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Live online classes &middot; Weekend &amp; weekday batches</p>
+        <h1>Become a Playwright automation engineer in <span class="accent">2 months</span></h1>
+        <p class="lead">Hands-on, project-based training in Playwright with TypeScript. Built for freshers, manual testers moving into automation, and Selenium testers who want to upgrade.</p>
+        <div class="cta-row">
+          <a href="#enquire" class="btn btn-primary">Book a free demo class</a>
+          <a href="#syllabus" class="btn btn-ghost">View syllabus</a>
+        </div>
+        <ul class="trust">
+          <li>Live classes + recordings</li>
+          <li>Real framework project</li>
+          <li>Resume &amp; interview prep</li>
+          <li>2-week full refund guarantee</li>
+          <li>Only 5 students per batch</li>
+        </ul>
+      </div>
+      <div class="code-card" aria-hidden="true">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+<pre><code><span class="c">// your first Playwright test</span>
+<span class="k">import</span> { test, expect } <span class="k">from</span> <span class="s">'@playwright/test'</span>;
+
+test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ page }) =&gt; {
+  <span class="k">await</span> page.goto(<span class="s">'/login'</span>);
+  <span class="k">await</span> page.getByLabel(<span class="s">'Email'</span>).fill(<span class="s">'qa@test.com'</span>);
+  <span class="k">await</span> page.getByRole(<span class="s">'button'</span>, { name: <span class="s">'Sign in'</span> }).click();
+  <span class="k">await</span> expect(page).toHaveURL(<span class="s">/dashboard/</span>);
+});</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div><strong>2 months</strong><span>structured path</span></div>
+      <div><strong>56&ndash;64</strong><span>live hours</span></div>
+      <div><strong>3 tracks</strong><span>fresher / manual / Selenium</span></div>
+      <div><strong>1 project</strong><span>end-to-end framework</span></div>
+    </div>
+    <!-- Stats: edit to match your real course -->
+  </section>
+
+  <!-- TRACKS -->
+  <section id="tracks" class="section">
+    <div class="container">
+      <h2>Pick the track that fits you</h2>
+      <p class="section-sub">Everyone starts from a different place. Choose yours and see what you'll learn.</p>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="fresher">I'm a fresher</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="manual">I'm a manual tester</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="selenium">I know Selenium</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-fresher" role="tabpanel">
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Your worry</h3>
+            <p>"I have no experience and no idea where to start. Will I ever get a job?"</p>
+            <h3>What we do</h3>
+            <ul class="ticks">
+              <li>Start from zero: testing basics, then JavaScript / TypeScript</li>
+              <li>Learn by building, with a project for your portfolio and GitHub</li>
+              <li>Resume review, mock interviews and a question bank</li>
+            </ul>
+          </div>
+          <div class="card highlight">
+            <h3>You'll finish with</h3>
+            <ul class="ticks">
+              <li>A working Playwright framework on your GitHub</li>
+              <li>Confidence to answer automation interview questions</li>
+              <li>Skills in UI, API and CI/CD testing</li>
+            </ul>
+            <a href="#enquire" class="btn btn-primary">Ask about the fresher batch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-manual" role="tabpanel">
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Your worry</h3>
+            <p>"I'm good at testing, but I can't code. Is automation too hard to learn now?"</p>
+            <h3>What we do</h3>
+            <ul class="ticks">
+              <li>Coding taught from a tester's point of view, no computer science degree needed</li>
+              <li>Turn your existing manual test cases into automated tests</li>
+              <li>Small steps, lots of practice and doubt-clearing sessions</li>
+            </ul>
+          </div>
+          <div class="card highlight">
+            <h3>You'll finish with</h3>
+            <ul class="ticks">
+              <li>The ability to automate the tests you run by hand today</li>
+              <li>A clear path to an automation role or a higher salary band</li>
+              <li>Your domain knowledge as an advantage, not a gap</li>
+            </ul>
+            <a href="#enquire" class="btn btn-primary">Ask about the manual-to-automation batch</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-selenium" role="tabpanel">
+        <div class="card-grid two">
+          <div class="card">
+            <h3>Your worry</h3>
+            <p>"My team uses Selenium. Is Playwright worth learning, and will my skills be wasted?"</p>
+            <h3>What we do</h3>
+            <ul class="ticks">
+              <li>Skip the basics. Map every Selenium concept to its Playwright equivalent</li>
+              <li>Migrate a real Selenium test suite step by step</li>
+              <li>Fix flaky tests with auto-waiting, tracing and parallel runs</li>
+            </ul>
+          </div>
+          <div class="card highlight">
+            <h3>You'll finish with</h3>
+            <ul class="ticks">
+              <li>A migration playbook you can take to your team</li>
+              <li>Faster, more stable tests with built-in reports and traces</li>
+              <li>A modern skill that is increasingly asked for in job postings</li>
+            </ul>
+            <a href="#enquire" class="btn btn-primary">Ask about the Selenium upgrade batch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PLAYWRIGHT -->
+  <section class="section alt">
+    <div class="container">
+      <h2>Why learn Playwright?</h2>
+      <div class="card-grid four">
+        <div class="card"><h3>Auto-waiting</h3><p>Far fewer flaky tests. No more sleeps and manual waits scattered through your code.</p></div>
+        <div class="card"><h3>One tool, many browsers</h3><p>Chromium, Firefox and WebKit with the same test code.</p></div>
+        <div class="card"><h3>UI + API in one place</h3><p>Test the front end and the back end with a single framework.</p></div>
+        <div class="card"><h3>Trace viewer &amp; reports</h3><p>Debug failures with screenshots, video and a step-by-step trace.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYLLABUS -->
+  <section id="syllabus" class="section">
+    <div class="container">
+      <h2>What you'll learn: week-by-week timeline</h2>
+      <p class="section-sub">2 months &middot; 56 live hours in the weekday batch, 64 in the weekend batch. Everything is taught in TypeScript. Selenium testers move quickly through Weeks 1&ndash;2 and spend the saved time on migration exercises.</p>
+      <div class="accordion">
+
+        <details open>
+          <summary><span>Week 1</span> Setup &amp; JavaScript / TypeScript foundations</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> The test automation ecosystem and where Playwright fits. Install Node.js, VS Code and Git. Variables (let / const), data types, operators, conditions, loops, template strings, string methods.</li>
+              <li><strong>Part B:</strong> Functions in depth: declarations, function expressions, anonymous functions, arrow functions, default and rest parameters, callbacks, higher-order functions, scope and closures. Arrays and array methods: map, filter, find, reduce, forEach, sort, includes.</li>
+            </ul>
+            <p class="meta">Assignment: 10 coding exercises on strings, arrays and functions.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 2</span> TypeScript, async programming &amp; your first test</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Objects (nested objects, destructuring, spread and rest, Object.keys / values / entries, JSON), Map and Set, classes and <code>this</code>, modules (import / export). TypeScript basics: type annotations, interfaces, type aliases, union types, enums, typed functions, intro to generics, tsconfig.</li>
+              <li><strong>Part B:</strong> Synchronous vs asynchronous code, callbacks, Promises (then / catch / finally, Promise.all), async / await, error handling with try / catch. Why every Playwright call needs <code>await</code>. Install Playwright, write and run your first test (headed and headless), browser context and page fixtures, playwright.config basics.</li>
+            </ul>
+            <p class="meta">Assignment: convert a callback-based script to Promises and async / await, then write 2 simple Playwright tests.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 3</span> Core Playwright: locators, actions &amp; assertions</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Locator strategies (CSS, XPath, getByRole, getByLabel, getByText, getByPlaceholder, getByTestId), typing and clicking, extracting text and input values, web-first assertions, how auto-waiting works, working with lists of elements (count, nth, first, all).</li>
+              <li><strong>Part B:</strong> UI components: dropdowns, radio buttons, checkboxes, auto-suggest dropdowns, visible / hidden checks, JavaScript alerts and dialogs, frames, child windows and tabs. Waiting for navigation and network responses in service-based apps.</li>
+            </ul>
+            <p class="meta">Assignment: automate a login and registration flow on a practice site.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 4</span> End-to-end flows, smart locators &amp; debugging tools</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Build a complete e-commerce flow: find a product dynamically, add to cart, check out, capture the order ID and verify it in order history. Filtering and chaining locators. Timeouts: test, assertion and action timeouts, and how they differ.</li>
+              <li><strong>Part B:</strong> Debugging toolkit: Playwright Inspector, UI mode, Codegen, Trace Viewer, HTML reports, screenshots and video. Finding the cause of a failing test. Using AI help to explain failures.</li>
+            </ul>
+            <p class="meta">Assignment: automate a full booking flow. This becomes the starting point of your capstone project.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 5</span> Framework design: Page Objects, fixtures &amp; test data</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Page Object Model: why and how, converting your Week 4 flow into page objects, folder structure, reusable utilities, test data in JSON, parameterized tests, environment variables with dotenv.</li>
+              <li><strong>Part B:</strong> Custom fixtures with <code>test.extend</code> (login fixture, API fixture, data fixture with setup and teardown), hooks, annotations, tagging. Reading and writing Excel files with ExcelJS. File upload and download strategies.</li>
+            </ul>
+            <p class="meta">Assignment: refactor your capstone into Page Objects with a login fixture.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 6</span> API testing, network control &amp; visual testing</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> API testing with Playwright's request context: GET / POST / PUT / DELETE, parsing responses, authentication tokens, validations. Hybrid tests: create an order through the API and verify it in the UI. Reusing login sessions with storage state.</li>
+              <li><strong>Part B:</strong> Network interception with <code>route</code>: modify, mock, delay and block requests and responses, test error states without a real back end. Visual testing with screenshots and <code>toHaveScreenshot</code>. Emulating mobile devices and viewports.</li>
+            </ul>
+            <p class="meta">Assignment: add API setup and one mocked-response test to your capstone.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 7</span> Scaling tests &amp; CI/CD</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Project configuration: projects and browsers, retries, serial vs parallel runs, workers, race conditions, tagging and running tests from the command line, npm scripts, HTML and Allure reports.</li>
+              <li><strong>Part B:</strong> Git and GitHub basics. GitHub Actions: write the workflow file, run on push and pull request, publish reports, run tests in parallel shards. Jenkins: install and build a parameterized job. Docker overview.</li>
+            </ul>
+            <p class="meta">Assignment: push your framework to GitHub with a working CI pipeline.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><span>Week 8</span> BDD, AI-assisted testing, capstone &amp; interview prep</summary>
+          <div class="week-body">
+            <p class="meta">Weekday batch: 7 h live this week &middot; Weekend batch: 8 h live this week</p>
+            <ul class="sessions">
+              <li><strong>Part A:</strong> Cucumber BDD with Playwright: feature files, step definitions, hooks, tags, scenario outlines. AI-assisted testing: Playwright MCP, built-in planner / generator / healer agents, Playwright CLI with an AI coding agent.</li>
+              <li><strong>Part B:</strong> Capstone presentations and code review. Interview preparation: commonly asked JavaScript and Playwright questions, resume and GitHub review, mock interview.</li>
+            </ul>
+            <p class="meta">Deliverable: your finished capstone framework on GitHub.</p>
+          </div>
+        </details>
+
+      </div>
+      <p class="note"><strong>Bonus recordings:</strong> running Playwright tests on a cloud service (Azure), an extra JavaScript interview-question bank, and more practice assignments.</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" class="section alt">
+    <div class="container">
+      <h2>Selenium vs Playwright</h2>
+      <p class="section-sub">An honest comparison. Selenium is still widely used, and your knowledge transfers.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Feature</th><th>Selenium</th><th>Playwright</th></tr></thead>
+          <tbody>
+            <tr><td>Waiting for elements</td><td>Mostly manual (explicit / implicit waits)</td><td>Built-in auto-waiting</td></tr>
+            <tr><td>Setup</td><td>Driver and library setup</td><td>One install, browsers included</td></tr>
+            <tr><td>Test runner</td><td>Bring your own (TestNG, JUnit, etc.)</td><td>Built-in Playwright Test</td></tr>
+            <tr><td>Debugging</td><td>Logs and screenshots</td><td>Trace viewer, video, codegen, inspector</td></tr>
+            <tr><td>API testing</td><td>Needs another library</td><td>Built in</td></tr>
+            <tr><td>Parallel runs</td><td>Needs grid or extra setup</td><td>Built in</td></tr>
+            <tr><td>Languages</td><td>Java, Python, C#, JS and more</td><td>TypeScript/JS, Python, Java, .NET</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects you'll build</h2>
+      <div class="card-grid three">
+        <div class="card"><h3>E-commerce test suite</h3><p>Login, search, cart and checkout flows with Page Objects and reusable fixtures.</p></div>
+        <div class="card"><h3>API + UI hybrid tests</h3><p>Create data through the API, verify it in the UI, and clean up automatically.</p></div>
+        <div class="card"><h3>CI pipeline</h3><p>Tests run on every commit, with reports published automatically.</p></div>
+      </div>
+      <p class="note">All code goes to your own GitHub so recruiters can see it.</p>
+    </div>
+  </section>
+
+  <!-- TRAINER -->
+  <section id="trainer" class="section alt">
+    <div class="container trainer">
+      <div class="avatar" aria-hidden="true">GV</div>
+      <div>
+        <h2>Meet your trainer</h2>
+        <!-- TODO (optional): add your companies/domains, certifications and a real photo -->
+        <p><strong>Gunasekaran Vellingiri</strong>, software testing professional with <strong>11 years of experience</strong>.</p>
+        <p>I teach Playwright the way it is used on real projects: clean frameworks, stable tests and CI pipelines, not just tool demos. Learn more about me and watch free lessons below.</p>
+        <p><a href="https://www.linkedin.com/in/gunasekaran-vellingiri/" class="link" target="_blank" rel="noopener">LinkedIn profile &rarr;</a> &nbsp;&middot;&nbsp; <a href="https://www.youtube.com/@learnplaywrightwithus" class="link" target="_blank" rel="noopener">YouTube channel &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section">
+    <div class="container">
+      <h2>How the classes work</h2>
+      <div class="card-grid four">
+        <div class="card"><h3>Live sessions</h3><p>Interactive classes on Zoom / Google Meet. Ask questions as you go.</p></div>
+        <div class="card"><h3>Recordings</h3><p>Missed a class? Watch the recording any time.</p></div>
+        <div class="card"><h3>Assignments</h3><p>Practice tasks after every session with feedback.</p></div>
+        <div class="card"><h3>Doubt support</h3><p>Dedicated chat group and doubt-clearing time.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY SMALL BATCHES -->
+  <section class="section" id="small-batches">
+    <div class="container">
+      <h2>Why only 5 students per batch?</h2>
+      <p class="section-sub">Large online classes are easy to join and easy to get lost in. We keep batches small so every student actually learns to automate.</p>
+      <div class="card-grid three">
+        <div class="card"><h3>Your doubts get answered</h3><p>Ask as many questions as you need during class. Nobody is waiting behind a queue of 50 other people.</p></div>
+        <div class="card"><h3>Your code is reviewed</h3><p>The trainer reads your code and gives feedback on your assignments and capstone, not just a solution video.</p></div>
+        <div class="card"><h3>Everyone codes live</h3><p>You write code in every session instead of only watching. Slow typing or a stuck setup gets fixed on the spot.</p></div>
+        <div class="card"><h3>Pace that fits the group</h3><p>With 5 people, the trainer can slow down on JavaScript or TypeScript basics, or speed up when the group is ready.</p></div>
+        <div class="card"><h3>The trainer knows your progress</h3><p>Weak areas are spotted early, so you get extra practice before you fall behind.</p></div>
+        <div class="card"><h3>Real interview practice</h3><p>Mock interviews and resume reviews are one to one, based on your own project and background.</p></div>
+      </div>
+      <p class="note">That's why we cap every batch at 5. When a batch is full, we start a new one instead of adding more students.</p>
+    </div>
+  </section>
+
+  <!-- PRICING / BATCH -->
+  <section class="section alt" id="batches">
+    <div class="container">
+      <h2>Upcoming batches</h2>
+      <p class="section-sub">Same course, same fee. Pick the schedule that suits you. All times are IST. <strong>Each batch is limited to 5 students</strong>, so you get personal attention in every class.</p>
+      <div class="batch-grid">
+        <div class="batch-card">
+          <div>
+            <p class="eyebrow">Weekday batch &middot; starts Mon 4 Jan 2027</p>
+            <h3>Playwright with TypeScript, 2 months</h3>
+            <ul class="ticks">
+              <li><strong>Mon</strong> 7&ndash;8 PM: doubt clinic and assignment review</li>
+              <li><strong>Tue, Wed, Fri</strong> 8&ndash;10 PM: live teaching</li>
+              <li>7 hours a week &middot; about 56 live hours</li>
+              <li><strong>Only 5 seats</strong></li>
+            </ul>
+          </div>
+        </div>
+        <div class="batch-card">
+          <div>
+            <p class="eyebrow">Weekend batch &middot; starts Sat 9 Jan 2027</p>
+            <h3>Playwright with TypeScript, 2 months</h3>
+            <ul class="ticks">
+              <li><strong>Sat &amp; Sun</strong> 2&ndash;6 PM: live teaching and practice</li>
+              <li>8 hours a week &middot; about 64 live hours</li>
+              <li><strong>Only 5 seats</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="batch-fee">
+        <p><strong>Fee: &#8377;30,000</strong> for the full 2-month course. Includes recordings, notes, assignments, project review and interview prep.</p>
+        <p><strong>2-week full refund guarantee:</strong> if you don't like the course in the first 2 weeks, you get all your money back.</p>
+        <a href="#enquire" class="btn btn-primary">Reserve your seat (only 5 per batch)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container narrow">
+      <h2>Frequently asked questions</h2>
+      <div class="accordion">
+        <details><summary>Do I need programming experience?</summary><p>No. The fresher and manual-tester tracks start with TypeScript basics. You only need a laptop and the will to practise.</p></details>
+        <details><summary>Why TypeScript and not Java?</summary><p>TypeScript is Playwright's primary language with the best documentation and newest features. If you need Java or Python, ask us about it when you enquire.</p></details>
+        <details><summary>Will the classes be recorded?</summary><p>Yes. Recordings are shared after every class.</p></details>
+        <details><summary>Will I get a job after the course?</summary><p>No trainer can honestly guarantee a job. We give you the skills, a portfolio project, resume feedback and mock interviews, which are what get you shortlisted and hired.</p></details>
+        <details><summary>What do I need on my laptop?</summary><p>Windows, Mac or Linux with 8 GB RAM, a stable internet connection, Node.js and VS Code. We help you set everything up in the first class.</p></details>
+        <details><summary>What if I'm not happy after the first class?</summary><p>You have 2 weeks. If you don't like the course in that time, tell us and you get a full refund.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY -->
+  <section id="enquire" class="section cta">
+    <div class="container narrow">
+      <h2>Book your free demo class</h2>
+      <p class="section-sub light">Fill in the form and we'll message you on WhatsApp with the demo details.</p>
+      <form id="enquiry-form" class="form" novalidate>
+        <label>Full name
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>Phone / WhatsApp number
+          <input type="tel" name="phone" required autocomplete="tel">
+        </label>
+        <label>Email
+          <input type="email" name="email" autocomplete="email">
+        </label>
+        <label>I am a
+          <select name="track" required>
+            <option value="">Select one</option>
+            <option>Fresher</option>
+            <option>Manual tester</option>
+            <option>Selenium tester</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Preferred batch
+          <select name="batch" required>
+            <option value="">Select one</option>
+            <option>Weekday (Mon, Tue, Wed, Fri evenings)</option>
+            <option>Weekend (Sat &amp; Sun, 2-6 PM)</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label>Anything you'd like to tell us? (optional)
+          <textarea name="message" rows="3"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Send on WhatsApp</button>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo">Test<span>Stage</span> Academy</p>
+      <p>Playwright automation training for testers at every level.</p>
+    </div>
+    <div>
+      <p><strong>Contact</strong></p>
+      <p>WhatsApp / Phone: <a href="https://wa.me/919159132746">+91 91591 32746</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/gunasekaran-vellingiri/" target="_blank" rel="noopener">Gunasekaran Vellingiri</a></p>
+    </div>
+    <div>
+      <p><strong>Follow</strong></p>
+      <p><a href="https://www.youtube.com/@learnplaywrightwithus" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://www.linkedin.com/in/gunasekaran-vellingiri/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> TestStage Academy. All rights reserved.</p>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">Chat on WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>
