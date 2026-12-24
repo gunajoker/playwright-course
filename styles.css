@@ -251,6 +251,19 @@ td:last-child { background: var(--accent-light); }
 .week-card .outcome { margin-bottom: 14px; }
 /* Green text on light backgrounds needs the darker green to stay readable */
 .batch-card .eyebrow { color: var(--accent-dark); }
+/* Batch card: start date pill, batch name, schedule rows, weekly total */
+.batch-card .eyebrow { display: inline-block; background: var(--accent-light); padding: 4px 12px; border-radius: 999px; letter-spacing: 0.8px; margin-bottom: 10px; }
+.batch-card h3 { margin-bottom: 12px; }
+.schedule li { display: grid; grid-template-columns: 104px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid #e6ebf3; }
+.schedule .day { font-weight: 700; }
+.schedule strong { display: block; }
+.schedule li span:last-child { color: var(--muted); }
+.schedule li span:last-child strong { color: var(--text); }
+.batch-total { border-top: 1px solid #e6ebf3; padding-top: 12px; color: var(--muted); font-size: 0.92rem; }
+@media (max-width: 520px) {
+  .batch-card { padding: 22px 20px; }
+  .batch-fee { padding: 20px; }
+}
 .form-msg.ok { color: var(--accent-dark); font-weight: 600; }
 /* Reviews */
 .review blockquote { color: var(--text); margin-bottom: 14px; }
