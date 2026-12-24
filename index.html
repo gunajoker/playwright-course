@@ -32,7 +32,7 @@
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">Live online classes &middot; Weekend &amp; weekday batches</p>
-        <h1>Become a Playwright automation engineer in <span class="accent">2 months</span></h1>
+        <h1>Become a Playwright automation engineer in <span class="accent">10 weeks</span></h1>
         <p class="lead">Hands-on, project-based training in Playwright with TypeScript. Built for freshers, manual testers moving into automation, and Selenium testers who want to upgrade.</p>
         <div class="cta-row">
           <a href="#enquire" class="btn btn-primary">Enquire now</a>
@@ -64,8 +64,8 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
   <!-- STATS BAR -->
   <section class="stats">
     <div class="container stats-grid">
-      <div><strong>2 months</strong><span>structured path</span></div>
-      <div><strong>56&ndash;64</strong><span>live hours</span></div>
+      <div><strong>10 weeks</strong><span>structured path</span></div>
+      <div><strong>70&ndash;80</strong><span>live hours</span></div>
       <div><strong>5 students</strong><span>maximum per batch</span></div>
       <div><strong><s class="was">&#8377;50,000</s> &#8377;30,000</strong><span>New Year offer, 2-week refund</span></div>
     </div>
@@ -192,7 +192,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
   <section id="syllabus" class="section">
     <div class="container">
       <h2>What you'll learn: week by week</h2>
-      <p class="section-sub">2 months &middot; 56 live hours in the weekday batch, 64 in the weekend batch. Everything is taught in TypeScript. Open any week for the full topic list. Selenium testers move quickly through Weeks 1&ndash;2 and spend the saved time on migration exercises.</p>
+      <p class="section-sub">10 weeks &middot; 70 live hours in the weekday batch, 80 in the weekend batch. Everything is taught in TypeScript. Open any week for the full topic list. Selenium testers move quickly through Weeks 1&ndash;2 and spend the saved time on migration exercises.</p>
       <div class="week-grid">
         <article class="week-card">
           <span class="week-num">Week 1</span>
@@ -229,6 +229,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
               <li>Promises</li>
               <li>async / await, try / catch</li>
               <li>Install Playwright, first test</li>
+              <li>Browser, context and page</li>
             </ul>
             <p class="meta">Assignment: Convert callbacks to async / await, write 2 Playwright tests</p>
           </div>
@@ -236,18 +237,18 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
         </article>
         <article class="week-card">
           <span class="week-num">Week 3</span>
-          <h3>Locators, actions &amp; assertions</h3>
-          <p class="outcome">You can automate a page: find elements, interact and verify.</p>
+          <h3>Locators &amp; actions</h3>
+          <p class="outcome">You can find any element on a page and interact with it.</p>
           <details>
             <summary>Topics and assignment</summary>
           <div class="week-body">
             <ul class="topics">
-              <li>Locators: CSS, XPath, getByRole, getByText</li>
+              <li>Locators: getByRole, getByLabel, getByText, getByPlaceholder, getByTestId</li>
+              <li>CSS and XPath as a fallback, strict mode</li>
               <li>Click, type, read text</li>
-              <li>Assertions</li>
-              <li>Auto-waiting</li>
+              <li>Hover, drag and drop, keyboard</li>
               <li>Dropdowns, radio buttons, checkboxes</li>
-              <li>Alerts, frames, tabs</li>
+              <li>Auto-waiting</li>
             </ul>
             <p class="meta">Assignment: Automate a login and registration flow</p>
           </div>
@@ -255,6 +256,25 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
         </article>
         <article class="week-card">
           <span class="week-num">Week 4</span>
+          <h3>Assertions &amp; tricky elements</h3>
+          <p class="outcome">You can verify results reliably and handle the elements that break beginner tests.</p>
+          <details>
+            <summary>Topics and assignment</summary>
+          <div class="week-body">
+            <ul class="topics">
+              <li>Web-first and soft assertions</li>
+              <li>Retrying checks: expect.poll, toPass</li>
+              <li>Web tables and date pickers</li>
+              <li>Alerts, frames, tabs</li>
+              <li>File upload / download</li>
+              <li>Read and write Excel</li>
+            </ul>
+            <p class="meta">Assignment: Automate a form with a table, a date picker and a file upload</p>
+          </div>
+          </details>
+        </article>
+        <article class="week-card">
+          <span class="week-num">Week 5</span>
           <h3>End-to-end flows &amp; debugging</h3>
           <p class="outcome">You can automate a full user journey and find why a test fails.</p>
           <details>
@@ -264,7 +284,9 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
               <li>E2E flow: search, cart, checkout</li>
               <li>Capture the order ID</li>
               <li>Chain and filter locators</li>
+              <li>Wait for network responses</li>
               <li>Timeouts</li>
+              <li>UI Mode and VS Code extension</li>
               <li>Inspector and Codegen</li>
               <li>Trace Viewer, HTML report</li>
             </ul>
@@ -273,7 +295,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
           </details>
         </article>
         <article class="week-card">
-          <span class="week-num">Week 5</span>
+          <span class="week-num">Week 6</span>
           <h3>Framework design</h3>
           <p class="outcome">You can structure tests like a real project.</p>
           <details>
@@ -286,14 +308,16 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
               <li>Parameterized tests</li>
               <li>Custom fixtures</li>
               <li>Hooks and tags</li>
-              <li>Excel, file upload / download</li>
+              <li>describe, test.step, skip / only / fixme / slow</li>
+              <li>Environments: baseURL, .env, dev / QA</li>
+              <li>ESLint: catch a missing await</li>
             </ul>
             <p class="meta">Assignment: Refactor your capstone to Page Objects</p>
           </div>
           </details>
         </article>
         <article class="week-card">
-          <span class="week-num">Week 6</span>
+          <span class="week-num">Week 7</span>
           <h3>API testing &amp; mocking</h3>
           <p class="outcome">You can test APIs and make UI tests faster and stable.</p>
           <details>
@@ -303,7 +327,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
               <li>API tests: GET, POST, PUT, DELETE</li>
               <li>Auth tokens</li>
               <li>API + UI hybrid test</li>
-              <li>Reuse login (storage state)</li>
+              <li>Log in once: storage state, setup project</li>
               <li>Mock and block requests</li>
               <li>Screenshot comparison</li>
               <li>Mobile emulation</li>
@@ -313,39 +337,56 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
           </details>
         </article>
         <article class="week-card">
-          <span class="week-num">Week 7</span>
-          <h3>Scaling &amp; CI/CD</h3>
-          <p class="outcome">Your tests run automatically on every code change.</p>
+          <span class="week-num">Week 8</span>
+          <h3>Scaling, stability &amp; reports</h3>
+          <p class="outcome">Your suite runs fast in parallel and shows clearly what failed.</p>
           <details>
             <summary>Topics and assignment</summary>
           <div class="week-body">
             <ul class="topics">
               <li>Config: browsers, retries, workers</li>
               <li>Parallel and serial runs</li>
+              <li>Flaky tests: retries, trace on first retry</li>
+              <li>Screenshot and video settings</li>
               <li>Run by tag, npm scripts</li>
               <li>HTML and Allure reports</li>
-              <li>Git and GitHub</li>
-              <li>GitHub Actions pipeline</li>
-              <li>Jenkins job, Docker overview</li>
+            </ul>
+            <p class="meta">Assignment: Run your capstone in parallel on 3 browsers with a report</p>
+          </div>
+          </details>
+        </article>
+        <article class="week-card">
+          <span class="week-num">Week 9</span>
+          <h3>Git &amp; CI/CD</h3>
+          <p class="outcome">Your tests run automatically on every code change.</p>
+          <details>
+            <summary>Topics and assignment</summary>
+          <div class="week-body">
+            <ul class="topics">
+              <li>Git and GitHub: branches, pull requests</li>
+              <li>GitHub Actions in depth: pipeline, secrets, sharding</li>
+              <li>Run on every push and on a schedule</li>
+              <li>Publish reports and traces from CI</li>
+              <li>Jenkins and Docker overview</li>
             </ul>
             <p class="meta">Assignment: Push to GitHub with a working CI pipeline</p>
           </div>
           </details>
         </article>
         <article class="week-card">
-          <span class="week-num">Week 8</span>
-          <h3>BDD, AI testing &amp; career prep</h3>
+          <span class="week-num">Week 10</span>
+          <h3>AI testing, accessibility &amp; career prep</h3>
           <p class="outcome">You finish a capstone project and are ready for interviews.</p>
           <details>
             <summary>Topics and assignment</summary>
           <div class="week-body">
             <ul class="topics">
-              <li>Cucumber BDD</li>
               <li>Playwright MCP and AI agents</li>
-              <li>Capstone presentation</li>
-              <li>Code review</li>
-              <li>Interview questions: JavaScript, Playwright</li>
-              <li>Resume, GitHub review, mock interview</li>
+              <li>Accessibility checks with axe-core</li>
+              <li>Finish and polish the capstone</li>
+              <li>Bonus: code review of your project</li>
+              <li>Bonus: interview questions (JavaScript, Playwright)</li>
+              <li>Bonus: resume, GitHub review, mock interview</li>
             </ul>
             <p class="meta">Assignment: Finished capstone on GitHub</p>
           </div>
@@ -436,7 +477,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
               <li><span class="day">Mon</span><span><strong>7&ndash;8 PM</strong>Doubt clinic and assignment review</span></li>
               <li><span class="day">Tue, Wed, Fri</span><span><strong>8&ndash;10 PM</strong>Live teaching</span></li>
             </ul>
-            <p class="batch-total">7 hours a week &middot; about 56 live hours</p>
+            <p class="batch-total">7 hours a week for 10 weeks &middot; about 70 live hours</p>
           </div>
         </div>
         <div class="batch-card">
@@ -446,13 +487,13 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
             <ul class="schedule">
               <li><span class="day">Sat &amp; Sun</span><span><strong>2&ndash;6 PM</strong>Live teaching and practice</span></li>
             </ul>
-            <p class="batch-total">8 hours a week &middot; about 64 live hours</p>
+            <p class="batch-total">8 hours a week for 10 weeks &middot; about 80 live hours</p>
           </div>
         </div>
       </div>
       <div class="batch-fee">
         <p class="price"><span class="offer-tag">New Year offer &middot; save &#8377;20,000</span> <s class="was">&#8377;50,000</s> <strong class="now">&#8377;30,000</strong></p>
-        <p>Regular fee &#8377;50,000. The January 2027 batches pay <strong>&#8377;30,000</strong> for the full 2-month course. Includes recordings, notes, assignments, project review and interview prep.</p>
+        <p>Regular fee &#8377;50,000. The January 2027 batches pay <strong>&#8377;30,000</strong> for the full 10-week course. Includes recordings, notes, assignments, project review and interview prep.</p>
         <p><strong>2-week full refund guarantee:</strong> if you don't like the course in the first 2 weeks, you get all your money back.</p>
         <a href="#enquire" class="btn btn-primary">Reserve your seat</a>
       </div>
