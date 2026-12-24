@@ -269,6 +269,15 @@ td:last-child { background: var(--accent-light); }
 .review blockquote { color: var(--text); margin-bottom: 14px; }
 .review figcaption strong { display: block; }
 .review figcaption span { color: var(--muted); font-size: 0.9rem; }
+/* Hero code sample: let the card shrink with its column, and keep any
+   scrollbar on narrow phones thin and dark instead of the white default */
+.hero-grid > * { min-width: 0; }
+.code-card pre { scrollbar-width: thin; scrollbar-color: #3a4a68 transparent; }
+/* Students-only practice site callout */
+.practice-site { margin: 24px 0 20px; }
+.practice-site .eyebrow { color: var(--accent-dark); margin-bottom: 6px; }
+.practice-site h3 { font-size: 1.25rem; }
+.practice-site p:last-child { color: var(--text); margin-bottom: 0; max-width: 760px; }
 /* Closing call-to-action band */
 .cta-band { text-align: center; padding: 56px 0; }
 .cta-band .section-sub { margin: 0 auto 22px; }

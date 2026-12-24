@@ -41,6 +41,7 @@
         <ul class="trust">
           <li>Live classes + recordings</li>
           <li>Real framework project</li>
+          <li>Students-only practice site</li>
           <li>Resume &amp; interview prep</li>
           <li>2-week full refund guarantee</li>
           <li>Only 5 students per batch</li>
@@ -54,7 +55,8 @@
 test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ page }) =&gt; {
   <span class="k">await</span> page.goto(<span class="s">'/login'</span>);
   <span class="k">await</span> page.getByLabel(<span class="s">'Email'</span>).fill(<span class="s">'qa@test.com'</span>);
-  <span class="k">await</span> page.getByRole(<span class="s">'button'</span>, { name: <span class="s">'Sign in'</span> }).click();
+  <span class="k">await</span> page.getByRole(<span class="s">'button'</span>, { name: <span class="s">'Sign in'</span> })
+    .click();
   <span class="k">await</span> expect(page).toHaveURL(<span class="s">/dashboard/</span>);
 });</code></pre>
       </div>
@@ -422,6 +424,11 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
   <section id="projects" class="section">
     <div class="container">
       <h2>Projects you'll build</h2>
+      <div class="card highlight practice-site">
+        <p class="eyebrow">Exclusive to students</p>
+        <h3>Our own practice site</h3>
+        <p>You learn every topic in the course on our dedicated demo site, built for this training and open only to enrolled students. No hunting for practice pages that change or break; each lesson has a page made for it.</p>
+      </div>
       <div class="card-grid three">
         <div class="card"><h3>E-commerce test suite</h3><p>Login, search, cart and checkout flows with Page Objects and reusable fixtures.</p></div>
         <div class="card"><h3>API + UI hybrid tests</h3><p>Create data through the API, verify it in the UI, and clean up automatically.</p></div>
@@ -493,7 +500,7 @@ test(<span class="s">'user can log in'</span>, <span class="k">async</span> ({ p
       </div>
       <div class="batch-fee">
         <p class="price"><span class="offer-tag">New Year offer &middot; save &#8377;20,000</span> <s class="was">&#8377;50,000</s> <strong class="now">&#8377;30,000</strong></p>
-        <p>Regular fee &#8377;50,000. The January 2027 batches pay <strong>&#8377;30,000</strong> for the full 10-week course. Includes recordings, notes, assignments, project review and interview prep.</p>
+        <p>Regular fee &#8377;50,000. The January 2027 batches pay <strong>&#8377;30,000</strong> for the full 10-week course. Includes access to the students-only practice site, recordings, notes, assignments, project review and interview prep.</p>
         <p><strong>2-week full refund guarantee:</strong> if you don't like the course in the first 2 weeks, you get all your money back.</p>
         <a href="#enquire" class="btn btn-primary">Reserve your seat</a>
       </div>
