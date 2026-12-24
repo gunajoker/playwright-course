@@ -6,7 +6,8 @@
   --text: #1b2433;
   --muted: #5a6577;
   --accent: #2ea66b;
-  --accent-dark: #228553;
+  --accent-dark: #1e7a4b;
+  --accent-darker: #17613b;
   --accent-light: #e5f6ed;
   --radius: 14px;
   --shadow: 0 6px 24px rgba(11, 18, 32, 0.08);
@@ -46,11 +47,11 @@ ul { list-style: none; }
   cursor: pointer; font-size: 1rem; transition: transform .15s, background .15s;
 }
 .btn:hover { transform: translateY(-1px); }
-.btn-primary { background: var(--accent); color: #fff; }
-.btn-primary:hover { background: var(--accent-dark); }
+.btn-primary { background: var(--accent-dark); color: #fff; }
+.btn-primary:hover { background: var(--accent-darker); }
 .btn-ghost { border-color: #3a4a68; color: #fff; }
 .btn-ghost:hover { background: #1a2742; }
-.btn-small { padding: 8px 16px; background: var(--accent); color: #fff !important; font-size: 0.9rem; }
+.btn-small { padding: 8px 16px; background: var(--accent-dark); color: #fff !important; font-size: 0.9rem; }
 .btn-block { width: 100%; }
 
 /* Hero */
@@ -92,7 +93,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.5px; margin-botto
   padding: 10px 20px; border-radius: 999px; border: 2px solid #d5dce8;
   background: #fff; cursor: pointer; font-weight: 600; font-size: 0.95rem; color: var(--text);
 }
-.tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.tab.active { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
 
@@ -164,7 +165,7 @@ td:last-child { background: var(--accent-light); }
 /* WhatsApp floating button */
 .wa-float {
   position: fixed; right: 18px; bottom: 18px; z-index: 60;
-  background: #25d366; color: #fff; text-decoration: none; font-weight: 700;
+  background: #25d366; color: #0b1220; text-decoration: none; font-weight: 700;
   padding: 12px 18px; border-radius: 999px; box-shadow: 0 6px 20px rgba(0,0,0,.25);
 }
 
@@ -202,3 +203,65 @@ td:last-child { background: var(--accent-light); }
 .batch-fee { background: #fff; border-radius: var(--radius); padding: 24px 28px; box-shadow: var(--shadow); }
 .batch-fee p { margin-bottom: 10px; }
 @media (max-width: 760px) { .batch-grid { grid-template-columns: 1fr; } }
+/* Week cards */
+.week-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; align-items: start; }
+.week-card { background: #fff; border: 1px solid #e0e6f0; border-radius: var(--radius); padding: 22px 24px; box-shadow: var(--shadow); border-top: 4px solid var(--accent); }
+.week-num { display: inline-block; text-transform: uppercase; letter-spacing: 1px; font-size: 0.78rem; font-weight: 700; color: var(--accent-dark); margin-bottom: 4px; }
+.week-card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.week-card .outcome { color: var(--muted); margin-bottom: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.chips li { background: var(--accent-light); color: var(--accent-dark); font-size: 0.84rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; }
+.week-card details { border-top: 1px solid #e6ebf3; padding-top: 10px; }
+.week-card summary { cursor: pointer; font-weight: 600; color: var(--accent-dark); list-style: none; font-size: 0.92rem; }
+.week-card summary::-webkit-details-marker { display: none; }
+.week-card summary::before { content: "+ "; }
+.week-card details[open] summary::before { content: "\2212 "; }
+.week-card .week-body { padding: 12px 0 0; }
+@media (max-width: 760px) { .week-grid { grid-template-columns: 1fr; } }
+/* Short topic lists inside week cards */
+.topics { columns: 2; column-gap: 24px; margin-bottom: 12px; }
+.topics li { break-inside: avoid; position: relative; padding-left: 16px; margin-bottom: 6px; font-size: 0.93rem; color: var(--text); }
+.topics li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.week-body .meta { background: var(--accent-light); padding: 8px 12px; border-radius: 8px; }
+@media (max-width: 520px) { .topics { columns: 1; } }
+/* Week cards: details always visible */
+.week-card .outcome { margin-bottom: 14px; }
+/* Green text on light backgrounds needs the darker green to stay readable */
+.batch-card .eyebrow { color: var(--accent-dark); }
+.form-msg.ok { color: var(--accent-dark); font-weight: 600; }
+/* Reviews */
+.review blockquote { color: var(--text); margin-bottom: 14px; }
+.review figcaption strong { display: block; }
+.review figcaption span { color: var(--muted); font-size: 0.9rem; }
+/* Closing call-to-action band */
+.cta-band { text-align: center; padding: 56px 0; }
+.cta-band .section-sub { margin: 0 auto 22px; }
+/* Enquiry popup */
+.enquire-dialog {
+  margin: auto; border: 0; padding: 26px 28px 28px; border-radius: var(--radius);
+  width: min(540px, 94vw); max-height: 92vh; overflow-y: auto;
+  color: var(--text); box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+}
+.enquire-dialog::backdrop { background: rgba(11, 18, 32, .72); }
+.dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.dialog-head h2 { font-size: 1.5rem; }
+.dialog-close { background: none; border: 0; font-size: 2rem; line-height: 1; cursor: pointer; color: var(--muted); padding: 0 4px; }
+.dialog-close:hover { color: var(--text); }
+.enquire-dialog .section-sub { margin-bottom: 18px; }
+.enquire-dialog .form { padding: 0; gap: 14px; }
+/* Launch offer pricing */
+.was { color: var(--muted); font-weight: 400; font-size: 0.7em; }
+.stats-grid .was { color: #aab6cc; }
+.price { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.price .was { font-size: 1.2rem; }
+.price .now { font-size: 2rem; color: var(--accent-dark); line-height: 1.1; }
+.offer-tag { background: var(--accent-light); color: var(--accent-dark); font-weight: 700; font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; }
+/* Collapse the nav to the menu button before the links run out of room */
+@media (max-width: 1024px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none; position: absolute; top: 64px; left: 0; right: 0;
+    background: var(--bg); flex-direction: column; padding: 18px 0 24px; gap: 16px;
+  }
+  .nav-links.open { display: flex; }
+}
