@@ -1,6 +1,6 @@
 # Playwright Course Website
 
-Single-page marketing site for a live online Playwright (TypeScript) automation course, with tracks for freshers, manual testers and Selenium testers. Visitors read the syllabus and send an enquiry; the enquiry form opens WhatsApp with the details pre-filled. Plain HTML, CSS and vanilla JavaScript, no build step. Brand: TestStage Academy (teststageacademy.com).
+Single-page marketing site for a live online Playwright (TypeScript) automation course, with tracks for freshers, manual testers and Selenium testers. Visitors read the syllabus and send an enquiry; the enquiry form (name, track, batch, optional note) opens WhatsApp with those details pre-filled; no email or phone is collected. Plain HTML, CSS and vanilla JavaScript, no build step. Brand: TestStage Academy (teststageacademy.com).
 
 To view it, open `index.html` in a browser.
 
@@ -15,7 +15,8 @@ To view it, open `index.html` in a browser.
 Site files in this folder:
 - `index.html` - page structure and content; the testimonials section (`id="reviews"`) is commented out until real student quotes are pasted in
 - `styles.css` - all styling and responsive rules
-- `script.js` - mobile menu, tabs, enquiry popup and form, WhatsApp links; set `FORM_ENDPOINT` (empty by default) to a Formspree URL to also POST each enquiry as a backup
+- `CNAME` - custom domain (teststageacademy.com) for GitHub Pages
+- `script.js` - mobile menu, tabs, enquiry popup and form (name, track, batch, note sent via WhatsApp), WhatsApp links; set `FORM_ENDPOINT` (empty by default) to a Formspree URL to also POST each enquiry as a backup
 
 ## Docs rules
 

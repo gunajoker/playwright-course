@@ -57,6 +57,8 @@ ul { list-style: none; }
 /* Hero */
 .hero { background: radial-gradient(1200px 500px at 80% -10%, #16305a 0%, var(--bg) 60%); color: #fff; padding: 80px 0 70px; }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+/* Let grid children shrink so the code box scrolls inside itself instead of widening the page */
+.hero-grid > * { min-width: 0; }
 .eyebrow { text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.78rem; font-weight: 700; color: var(--accent); margin-bottom: 14px; }
 h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; letter-spacing: -1px; margin-bottom: 18px; }
 .accent { color: var(--accent); }
@@ -69,6 +71,12 @@ h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; letter-spacing: -
 .code-dots { display: flex; gap: 6px; margin-bottom: 12px; }
 .code-dots i { width: 11px; height: 11px; border-radius: 50%; background: #3a4a68; }
 .code-card pre { overflow-x: auto; font-size: 0.85rem; line-height: 1.7; font-family: Consolas, "Courier New", monospace; color: #dbe5f5; }
+/* Phones: wrap long code lines so the whole snippet fits without sideways scrolling */
+@media (max-width: 600px) {
+  .code-card { padding: 16px 14px; }
+  /* Text size follows the screen width so the longest line (62 characters) stays on one row; wrapping is only a fallback */
+  .code-card pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: clamp(0.53rem, calc((92vw - 32px) / 36), 0.74rem); line-height: 1.6; }
+}
 .code-card .c { color: #6b7d9c; }
 .code-card .k { color: #c792ea; }
 .code-card .s { color: #a5e075; }
@@ -94,6 +102,11 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.5px; margin-botto
   background: #fff; cursor: pointer; font-weight: 600; font-size: 0.95rem; color: var(--text);
 }
 .tab.active { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+/* Phones: all three tabs in one row, equal width, text wraps inside each button */
+@media (max-width: 600px) {
+  .tabs { flex-wrap: nowrap; gap: 6px; }
+  .tab { flex: 1 1 0; min-width: 0; padding: 9px 6px; font-size: 0.8rem; line-height: 1.25; border-radius: 18px; text-align: center; }
+}
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
 
@@ -124,13 +137,19 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.5px; margin-botto
 table { width: 100%; border-collapse: collapse; background: #fff; min-width: 560px; }
 th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid #e6ebf3; }
 th { background: var(--bg); color: #fff; font-size: 0.9rem; }
+/* Phones: smaller text and tighter cells so the comparison fits the screen without sideways scrolling */
+@media (max-width: 600px) {
+  table { min-width: 0; }
+  th, td { padding: 8px 7px; font-size: 0.76rem; line-height: 1.35; }
+  th { font-size: 0.78rem; }
+}
 td:first-child { font-weight: 600; }
 td:last-child { background: var(--accent-light); }
 
 /* Trainer */
 .trainer { display: flex; gap: 36px; align-items: center; }
 .avatar {
-  flex: 0 0 140px; height: 140px; border-radius: 50%; background: var(--bg); color: var(--accent);
+  flex: none; width: 140px; height: 140px; border-radius: 50%; background: var(--bg); color: var(--accent);
   display: grid; place-items: center; font-size: 2.4rem; font-weight: 800;
 }
 .trainer p { margin-bottom: 10px; color: var(--muted); }
@@ -167,6 +186,7 @@ td:last-child { background: var(--accent-light); }
   position: fixed; right: 18px; bottom: 18px; z-index: 60;
   background: #25d366; color: #0b1220; text-decoration: none; font-weight: 700;
   padding: 12px 18px; border-radius: 999px; box-shadow: 0 6px 20px rgba(0,0,0,.25);
+  display: inline-flex; align-items: center; gap: 8px;
 }
 
 /* Responsive */
@@ -187,7 +207,10 @@ td:last-child { background: var(--accent-light); }
 @media (max-width: 520px) {
   .card-grid.four { grid-template-columns: 1fr; }
   .section { padding: 56px 0; }
-  .wa-float { padding: 10px 14px; font-size: 0.9rem; }
+  /* Phone: small round icon so it no longer covers the page */
+  .wa-float { width: 48px; height: 48px; padding: 0; justify-content: center; right: 12px; bottom: 12px; }
+  .wa-float span { display: none; }
+  .copy { margin-bottom: 56px; }
 }
 
 /* Syllabus week body */

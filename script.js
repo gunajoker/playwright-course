@@ -33,7 +33,7 @@ tabs.forEach(tab =>
 );
 
 // Enquiry form -> opens WhatsApp with the details pre-filled.
-// (No backend needed. Swap this for Formspree/Google Forms later if you want email capture.)
+// (No backend needed. The visitor's number comes from WhatsApp itself, so the form asks only name, track and batch.)
 const form = document.getElementById("enquiry-form");
 const msg = document.getElementById("form-msg");
 form.addEventListener("submit", e => {
@@ -44,26 +44,22 @@ form.addEventListener("submit", e => {
 
   const data = new FormData(form);
   const name = (data.get("name") || "").trim();
-  const phone = (data.get("phone") || "").trim();
   const track = data.get("track");
   const batch = data.get("batch");
 
   const missing = [];
   if (!name) missing.push("name");
-  if (!/^[+\d][\d\s-]{6,}$/.test(phone)) missing.push("phone");
   if (!track) missing.push("track");
   if (!batch) missing.push("batch");
   if (missing.length) {
     missing.forEach(n => form.elements[n].classList.add("invalid"));
-    msg.textContent = "Please fill in your name, a valid phone number, your track and preferred batch.";
+    msg.textContent = "Please fill in your name, your track and preferred batch.";
     return;
   }
 
   const text =
     "Hi, I'd like to enquire about the Playwright course.\n" +
     "Name: " + name + "\n" +
-    "Phone: " + phone + "\n" +
-    "Email: " + ((data.get("email") || "").trim() || "-") + "\n" +
     "Track: " + track + "\n" +
     "Batch: " + batch + "\n" +
     "Note: " + ((data.get("message") || "").trim() || "-");
